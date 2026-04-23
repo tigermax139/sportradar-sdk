@@ -7,10 +7,7 @@ class SportradarApiBase {
 		});
 
 		this.client.interceptors.request.use((config) => {
-			if (!config.params) {
-				config.params = {};
-			}
-			config.params.api_key = apiKey;
+			config.headers['x-api-key'] = apiKey;
 			return config;
 		});
 		this.client.interceptors.response.use((res) => res, this.onRequestError.bind(this));
@@ -20,11 +17,12 @@ class SportradarApiBase {
 	 * @param {import('axios').AxiosError} err
 	 * */
 	onRequestError(err) {
-		const params = err.config.params;
-		// mask api key
-		const apiKey = [...(params.api_key || '')];
-		apiKey.splice(2, 5, '*', '*', '*', '*', '*');
-		params.api_key = apiKey.join('');
+		const rawKey = err.config?.headers?.['x-api-key'];
+		if (rawKey) {
+			const masked = [...rawKey];
+			masked.splice(2, 5, '*', '*', '*', '*', '*');
+			err.config.headers['x-api-key'] = masked.join('');
+		}
 
 		return Promise.reject(err);
 	}
