@@ -33,7 +33,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -50,7 +50,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -67,7 +67,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -84,7 +84,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -101,7 +101,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -122,7 +122,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			);
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -141,7 +141,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -157,7 +157,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -174,7 +174,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -193,7 +193,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -209,7 +209,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -228,7 +228,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -244,7 +244,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -260,7 +260,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -276,7 +276,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -292,7 +292,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -312,7 +312,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -333,7 +333,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			);
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -350,7 +350,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -370,7 +370,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -390,7 +390,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -407,7 +407,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -424,7 +424,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -441,7 +441,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -458,7 +458,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -477,7 +477,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -497,7 +497,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -516,7 +516,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -533,7 +533,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -550,7 +550,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -567,7 +567,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -586,7 +586,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -605,7 +605,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -624,7 +624,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -643,7 +643,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -678,7 +678,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -713,7 +713,7 @@ class SportradarBasketballV2Api extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 }
