@@ -34,7 +34,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -52,7 +52,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -70,7 +70,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -88,7 +88,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -106,7 +106,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -125,7 +125,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -145,7 +145,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -162,7 +162,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -180,7 +180,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -198,7 +198,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -218,7 +218,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -235,7 +235,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -255,7 +255,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -272,7 +272,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -289,7 +289,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -306,7 +306,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -323,7 +323,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -344,7 +344,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -363,7 +363,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -381,7 +381,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -399,7 +399,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -420,7 +420,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -441,7 +441,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -459,7 +459,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -477,7 +477,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -495,7 +495,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -513,7 +513,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -533,7 +533,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -554,7 +554,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -574,7 +574,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -592,7 +592,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -610,7 +610,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -628,7 +628,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -648,7 +648,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -668,7 +668,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -688,7 +688,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -708,7 +708,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -744,7 +744,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 
@@ -780,7 +780,7 @@ class SportradarIceHockeyV2GlobalApi extends SportradarApiBase {
 			});
 			return data;
 		} catch (e) {
-			this.onRequestError(e);
+			throw e;
 		}
 	}
 }
